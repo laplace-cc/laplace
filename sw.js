@@ -1,4 +1,4 @@
-const CACHE_NAME = 'laplace-v1';
+const CACHE_NAME = 'laplace-v2';
 const OFFLINE_URLS = ['/', '/logo.png'];
 
 self.addEventListener('install', (event) => {
